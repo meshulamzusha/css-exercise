@@ -1,0 +1,129 @@
+nav {
+    font-size: 1.5rem;
+    background-color: rgb(32, 57, 61);
+    height: 2.2rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav a {
+    padding: 1vw;
+    text-decoration-line: underline;
+    text-decoration-thickness: 20%;
+    color: white;
+}
+
+nav div {
+    color: #475f66;
+    display: inline;
+}
+
+.side_icon {
+    position: absolute;
+    top: 0.5em;
+    right: 3em;
+    width: 1.3vw;
+}
+
+.flashes {
+    height: 120px;
+    border-bottom: 1px solid #05090a;
+}
+
+.flashes_icon {
+    position: relative;
+    left: 98%;
+    top: 65%;
+    background-color: #20393d;
+    box-shadow: -8px 6px 1px #dadedf;
+    width: 1.3vw;
+    padding: 5px;
+}
+
+.flashes_icon::after {
+    color: #000;
+}
+
+section h3 {
+    position: relative;
+    left: 89%;
+    top: 63%;
+    font-size: 2vw;
+    color: #fbeff0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom, #c4091e 70%, #20393d 25%);
+    display: inline;
+    margin: 0;
+}
+
+.all_flashes {
+    position: relative;
+    top: 60%;
+    right: 6%;
+    display: inline;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 25px;
+    margin: 0;
+}
+
+.left_icon {
+    position: relative;
+    top: 60%;
+    right: 7%;
+    display: inline;
+    margin: 0;
+    color: #ff0000;
+    font-size: larger;
+}
+
+.news {
+    text-decoration-color: #c10a1c;
+}
+
+.chasidim {
+    text-decoration-color: #d57a29;
+}
+
+.politic {
+    text-decoration-color: #647b89;
+}
+
+.law {
+    text-decoration-color: #7a6f53;
+}
+
+.music {
+    text-decoration-color: #aa757b;
+}
+
+.health {
+    text-decoration-color: #4e9583;
+}
+
+.opinions {
+    text-decoration-color: #8a9a59;
+}
+
+.cars {
+    text-decoration-color: #5e7481;
+}
+
+.tourism {
+    text-decoration-color: #a4d2ec;
+}
+
+.business {
+    text-decoration-color: #8c7e64;
+}
+
+.recipes {
+    text-decoration-color: #c27c58;
+}
+
+.trendy {
+    text-decoration-color: #7c9dbc;
+}
+
+.forums {
+    text-decoration-color: #9c917f;
+}
